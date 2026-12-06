@@ -106,20 +106,30 @@ Peluang sakit jika positif = 9 / 108 ≈ **8,3%**.
 
 **Soal 1 (konsep).** Dina meminta chatbot menyelesaikan lima soal statistik, membaca jawabannya, dan merasa paham. Seminggu kemudian ia tidak bisa mengerjakan soal serupa saat kuis. (a) Istilah apa yang menggambarkan keadaan Dina? (b) Sebutkan dua perubahan cara belajar yang akan membantu.
 
-*Kunci / indikator benar:*
+**Sebelum membuka kunci**, tuliskan dulu jawaban dan alasanmu (di kertas atau catatan). Setelah itu bandingkan dengan kunci.
+
+<details>
+<summary>Lihat kunci / indikator benar (Soal 1)</summary>
 
 - (a) Paham semu (*illusion of understanding*). Jawaban yang menyebut "tidak menarik ingatan sendiri" atau "terlalu bergantung pada jawaban AI" juga diterima.
 - (b) Dua dari: mencoba soal sendiri dulu sebelum bertanya ke AI; menutup jawaban lalu mengerjakan ulang dari ingatan (*retrieval practice*); menjelaskan langkahnya dengan kata sendiri; meminta AI membimbing dengan pertanyaan dan petunjuk, bukan jawaban akhir; mengecek jawaban AI.
 
+</details>
+
 **Soal 2 (penerapan).** Suatu penyakit diderita 5% populasi. Tes mendeteksi 80% orang sakit dan memberi hasil positif palsu pada 10% orang sehat. Seseorang dites positif. Susun tabel dari 1.000 orang, lalu hitung peluang ia sakit. Sebutkan kelompok mana yang menjadi penyebut.
 
-*Kunci:*
+**Sebelum menghitung dan sebelum membuka kunci**, tuliskan dulu kelompok mana yang akan kamu pakai sebagai penyebut dan alasannya. Lalu hitung, tuliskan jawabanmu, dan baru bandingkan dengan kunci. Perhatikan apakah kamu sempat membalik arah peluang (peluang positif jika sakit vs peluang sakit jika positif).
+
+<details>
+<summary>Lihat kunci (Soal 2)</summary>
 
 - Sakit = 50 orang → 40 positif, 10 negatif.
 - Sehat = 950 orang → 95 positif (10%), 855 negatif.
 - Total positif = 40 + 95 = 135 (inilah **penyebutnya**).
 - Peluang sakit jika positif = 40 / 135 ≈ **29,6%**.
 - Indikator benar: tabel disusun dengan benar dan penyebutnya seluruh yang positif (135), bukan seluruh yang sakit (50). Jawaban "80%" menunjukkan kesalahan umum yang sama dengan contoh.
+
+</details>
 
 ## Referensi terverifikasi
 Format: sumber, lalu bagian yang mendukung. Tanda ✔ berarti DOI sudah dibuka dan dicocokkan dengan halaman aslinya.
