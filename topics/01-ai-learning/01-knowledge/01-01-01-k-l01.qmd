@@ -111,18 +111,18 @@ Peluang sakit jika positif = 9 / 108 ≈ **8,3%**.
 - (a) Paham semu (*illusion of understanding*). Jawaban yang menyebut "tidak menarik ingatan sendiri" atau "terlalu bergantung pada jawaban AI" juga diterima.
 - (b) Dua dari: mencoba soal sendiri dulu sebelum bertanya ke AI; menutup jawaban lalu mengerjakan ulang dari ingatan (*retrieval practice*); menjelaskan langkahnya dengan kata sendiri; meminta AI membimbing dengan pertanyaan dan petunjuk, bukan jawaban akhir; mengecek jawaban AI.
 
-**Soal 2 (penerapan).** Suatu penyakit diderita 2% populasi. Tes mendeteksi 80% orang sakit dan memberi hasil positif palsu pada 10% orang sehat. Seseorang dites positif. Susun tabel dari 1.000 orang, lalu hitung peluang ia sakit. Sebutkan kelompok mana yang menjadi penyebut.
+**Soal 2 (penerapan).** Suatu penyakit diderita 5% populasi. Tes mendeteksi 80% orang sakit dan memberi hasil positif palsu pada 10% orang sehat. Seseorang dites positif. Susun tabel dari 1.000 orang, lalu hitung peluang ia sakit. Sebutkan kelompok mana yang menjadi penyebut.
 
 *Kunci:*
 
-- Sakit = 20 orang → 16 positif, 4 negatif.
-- Sehat = 980 orang → 98 positif (10%), 882 negatif.
-- Total positif = 16 + 98 = 114 (inilah **penyebutnya**).
-- Peluang sakit jika positif = 16 / 114 ≈ **14%** (14,04%).
-- Indikator benar: tabel disusun dengan benar dan penyebutnya seluruh yang positif (114), bukan seluruh yang sakit (20). Jawaban "80%" menunjukkan kesalahan umum yang sama dengan contoh.
+- Sakit = 50 orang → 40 positif, 10 negatif.
+- Sehat = 950 orang → 95 positif (10%), 855 negatif.
+- Total positif = 40 + 95 = 135 (inilah **penyebutnya**).
+- Peluang sakit jika positif = 40 / 135 ≈ **29,6%**.
+- Indikator benar: tabel disusun dengan benar dan penyebutnya seluruh yang positif (135), bukan seluruh yang sakit (50). Jawaban "80%" menunjukkan kesalahan umum yang sama dengan contoh.
 
 ## Referensi terverifikasi
-Format: sumber, lalu bagian yang mendukung. Status cek: ✔ sudah dibuka halaman aslinya; ◐ DOI/rincian perlu dicek ulang sebelum review.
+Format: sumber, lalu bagian yang mendukung. Tanda ✔ berarti DOI sudah dibuka dan dicocokkan dengan halaman aslinya.
 
 1. ✔ Roediger, H. L., & Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. *Psychological Science, 17*(3), 249–255. <https://doi.org/10.1111/j.1467-9280.2006.01693.x>. *Mendukung:* tes mengungguli belajar ulang pada tes tertunda (2 hari, 1 minggu), padahal belajar ulang membuat siswa lebih yakin.
 2. ✔ Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. *Proceedings of the National Academy of Sciences, 122*(26), e2422633122. <https://doi.org/10.1073/pnas.2422633122>. *Mendukung:* akses AI tanpa pengaman meningkatkan performa latihan tetapi menurunkan hasil saat akses dicabut; versi tutor dengan pengaman mengurangi efek itu. *Batas:* subjek siswa SMA pada pelajaran matematika, bukan mahasiswa.
@@ -132,7 +132,7 @@ Format: sumber, lalu bagian yang mendukung. Status cek: ✔ sudah dibuka halaman
 
 ## Catatan penggunaan AI dan etika
 - **Peran AI:** Claude (Anthropic, Sonnet 5.5) membantu menyusun kerangka halaman, merumuskan teks, dan membuat contoh angka. Pemilihan konsep dan keputusan isi tetap di penulis.
-- **Pengecekan manusia:** referensi dicari dan dibuka ke halaman aslinya (bukan dari ingatan AI); angka contoh Bayes (9/108 dan 16/114) dihitung ulang manual. Referensi bertanda ◐ masih perlu dicek rinciannya.
+- **Pengecekan manusia:** referensi dicari dan dibuka ke halaman aslinya (bukan dari ingatan AI); angka contoh Bayes (9/108 dan 40/135) dihitung ulang manual.
 - **Batas contoh:** perbandingan "AI pemberi jawaban vs AI tutor" di atas adalah ilustrasi. Transkrip asli dari uji P-L01 akan menggantikannya.
 - **Data yang tidak dibagikan:** tidak ada data pribadi, identitas penguji, atau dokumen berhak cipta yang dimasukkan ke AI.
 
