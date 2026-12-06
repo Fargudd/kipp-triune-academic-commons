@@ -100,7 +100,7 @@ Peluang sakit jika positif = 9 / 108 ≈ **8,3%**.
 - *AI pemberi jawaban:* "Jawabannya sekitar 8,3% karena ... (rumus Bayes lengkap)." Kita membaca dan mengangguk, tapi belum pernah menyusun tabelnya sendiri.
 - *AI tutor:* "Dari 1.000 orang, berapa yang kamu perkirakan benar-benar sakit?" → kita menjawab → "Dari yang sakit itu, berapa yang hasilnya positif?" → ... → "Sekarang, di antara semua yang positif, berapa persen yang sakit? Kelompok mana yang jadi penyebutnya?" Kitalah yang menghitung angka akhirnya.
 
-[ISI: ganti ilustrasi di atas dengan cuplikan percakapan AI yang asli (teks/screenshot, plus nama model dan tanggal) setelah P-L01 v0.1 dari Banu tersedia. Koordinasi dengan Agastya (S-L01) agar contoh tidak dobel.]
+Transkrip asli percakapan dengan AI tutor (prompt P-L01, Claude Sonnet 5.5, 6 Desember 2026) tersedia di [S-L01](../02-skills/01-02-01-s-l01.qmd). Halaman ini sengaja tidak menyalinnya agar contoh tidak dobel; ilustrasi di atas hanya menggambarkan perbedaan alurnya.
 
 ## Latihan dan uji pemahaman
 
@@ -143,13 +143,13 @@ Format: sumber, lalu bagian yang mendukung. Tanda ✔ berarti DOI sudah dibuka d
 ## Catatan penggunaan AI dan etika
 - **Peran AI:** Claude (Anthropic, Sonnet 5.5) membantu menyusun kerangka halaman, merumuskan teks, dan membuat contoh angka. Pemilihan konsep dan keputusan isi tetap di penulis.
 - **Pengecekan manusia:** referensi dicari dan dibuka ke halaman aslinya (bukan dari ingatan AI); angka contoh Bayes (9/108 dan 40/135) dihitung ulang manual.
-- **Batas contoh:** perbandingan "AI pemberi jawaban vs AI tutor" di atas adalah ilustrasi. Transkrip asli dari uji P-L01 akan menggantikannya.
+- **Batas contoh:** perbandingan "AI pemberi jawaban vs AI tutor" di atas adalah ilustrasi alur, bukan transkrip. Transkrip asli ada di S-L01.
 - **Data yang tidak dibagikan:** tidak ada data pribadi, identitas penguji, atau dokumen berhak cipta yang dimasukkan ke AI.
 
 ## Peer review, uji pengguna, dan refleksi
-- Reviewer dari tim lain: [ISI]
-- Bukti uji: [ISI]
-- Temuan dan revisi: [ISI]
-- Tautan PR/Issue: [ISI]
+- Reviewer dari tim lain: [ISI – nama reviewer Tim 02 dan tanggal review di PR #23]
+- Bukti uji: halaman ini dipakai sebagai acuan konsep pada sesi belajar uji [C-L01](../04-case-studies/01-04-01-c-l01.qmd) pada 6 Desember 2026 (4 peserta di luar Tim 01–02; rata-rata skor 3 → 7,5 dari 10).
+- Temuan dan revisi: [ISI – poin dari reviewer dan perubahan yang dilakukan]
+- Tautan PR: <https://github.com/azral1962/kipp-triune-academic-commons/pull/23>
 
-> **Status DRAFT:** berkas ini merupakan kerangka awal. Belum ada validasi isi atau pengujian oleh mahasiswa.
+> **Status DRAFT:** isi dan referensi sudah lengkap dan dicek ke sumber aslinya. Halaman ini sudah dipakai sebagai acuan pada sesi uji C-L01 (6 Desember 2026); menunggu peer review Tim 02.
